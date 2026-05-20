@@ -1,5 +1,5 @@
 # trabalha-infra-furb
-Trabalho desenvolvido para disciplina de Infraestrutura de Tecnologia da Informação e Comunicação
+Trabalho desenvolvido para disciplina de Infraestrutura de Tecnologia da Informação e Comunicação a
 # PontoMed - Sistema de Prontuário Médico
 
 Trabalho desenvolvido para a disciplina de **Infraestrutura de Tecnologia da Informação e Comunicação** – FURB.
