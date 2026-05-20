@@ -58,14 +58,14 @@ src/main/java/br/furb/pontomed/
 
 Todos os endpoints de prontuário usam o prefixo `/api`.
 
-| Método | Rota                                    | Descrição                        |
-|--------|-----------------------------------------|----------------------------------|
-| POST   | /api/patients/{patientId}/records       | Cria prontuário para paciente    |
-| GET    | /api/records                            | Lista todos os prontuários       |
-| GET    | /api/records/{id}                       | Busca prontuário por ID          |
-| GET    | /api/patients/{patientId}/records       | Lista prontuários de um paciente |
-| PUT    | /api/records/{id}                       | Atualiza prontuário              |
-| DELETE | /api/records/{id}                       | Remove prontuário                |
+| Método | Rota                                       | Descrição                        |
+|--------|--------------------------------------------|----------------------------------|
+| POST   | /api/medical-records/patient/{patientId}   | Cria prontuário para paciente    |
+| GET    | /api/medical-records                       | Lista todos os prontuários       |
+| GET    | /api/medical-records/{id}                  | Busca prontuário por ID          |
+| GET    | /api/medical-records/patient/{patientId}   | Lista prontuários de um paciente |
+| PUT    | /api/medical-records/{id}                  | Atualiza prontuário              |
+| DELETE | /api/medical-records/{id}                  | Remove prontuário                |
 
 ## Payloads para teste
 
