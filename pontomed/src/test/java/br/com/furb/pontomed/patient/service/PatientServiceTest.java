@@ -82,6 +82,7 @@ class PatientServiceTest {
 
         Patient result = service.findById(1L);
 
+
         assertThat(result).isNotNull();
         assertThat(result.getCpf()).isEqualTo("12345678900");
     }
