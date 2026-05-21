@@ -30,7 +30,7 @@ class PatientServiceTest {
 
     @BeforeEach
     void setUp() {
-        patient = new Patient("Rafael Klug", "12345678900",
+        patient = new Patient("Ricardo Klug", "12345678900",
                 LocalDate.of(1995, 3, 10), "rafaeljulioklug@gmail.com", "47999999999");
         patient.setId(1L);
     }
@@ -81,6 +81,7 @@ class PatientServiceTest {
         when(repository.findById(1L)).thenReturn(Optional.of(patient));
 
         Patient result = service.findById(1L);
+
 
         assertThat(result).isNotNull();
         assertThat(result.getCpf()).isEqualTo("12345678900");
